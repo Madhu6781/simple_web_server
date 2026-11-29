@@ -21,7 +21,7 @@ Serving the HTML pages.
 Testing the webserver.
 
 # PROGRAM:
-
+```
 <html>
     <head>
         <title>EXPERIMENT</title>
@@ -108,7 +108,7 @@ Testing the webserver.
     </body>
 </html>
 
-
+```
 # OUTPUT:
 <img width="1920" height="1029" alt="WEB EXP-1" src="https://github.com/user-attachments/assets/9a36a932-4c1c-4fef-9101-11f9f0eb9202" />
 
