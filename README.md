@@ -23,7 +23,8 @@ Testing the webserver.
 # PROGRAM:
 
 # OUTPUT:
-<img width="1920" height="1080" alt="WEB EXP-1" src="https://github.com/user-attachments/assets/08eaa660-e047-406d-9987-71924d8610af" />
+<img width="1920" height="1029" alt="WEB EXP-1" src="https://github.com/user-attachments/assets/9a36a932-4c1c-4fef-9101-11f9f0eb9202" />
+
 
 
 # RESULT:
